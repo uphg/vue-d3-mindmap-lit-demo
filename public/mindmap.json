@@ -1,0 +1,72 @@
+{
+  "name": "Vue3 思维导图",
+  "content": "Vue3 核心概念思维导图",
+  "children": [
+    {
+      "name": "组合式API",
+      "content": "Composition API",
+      "children": [
+        {
+          "name": "setup",
+          "content": "组件配置选项"
+        },
+        {
+          "name": "ref",
+          "content": "创建响应式引用"
+        },
+        {
+          "name": "reactive",
+          "content": "创建响应式对象"
+        },
+        {
+          "name": "computed",
+          "content": "计算属性"
+        },
+        {
+          "name": "watch",
+          "content": "侦听器"
+        }
+      ]
+    },
+    {
+      "name": "生命周期",
+      "content": "Lifecycle Hooks",
+      "children": [
+        {
+          "name": "onMounted",
+          "content": "组件挂载完成后调用"
+        },
+        {
+          "name": "onUpdated",
+          "content": "组件更新后调用"
+        },
+        {
+          "name": "onUnmounted",
+          "content": "组件卸载后调用"
+        }
+      ]
+    },
+    {
+      "name": "响应式系统",
+      "content": "Reactivity System",
+      "children": [
+        {
+          "name": "Proxy",
+          "content": "使用Proxy实现响应式"
+        },
+        {
+          "name": "Effect",
+          "content": "副作用函数"
+        },
+        {
+          "name": "Track",
+          "content": "依赖收集"
+        },
+        {
+          "name": "Trigger",
+          "content": "触发更新"
+        }
+      ]
+    }
+  ]
+}
